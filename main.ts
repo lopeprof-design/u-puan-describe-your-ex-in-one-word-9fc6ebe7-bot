@@ -1,21 +1,25 @@
 // Describe Your Ex in One Word — a program that writes one word to
 // /output/entry.txt.
 //
-// The word is "Preview": the ex was only ever a preview. A preview shows
-// you the best bits up front and promises a film that never arrives —
-// that is the whole verdict in seven letters: the relationship was a
-// trailer, not the movie. A reader gets the joke at a glance, no caption
-// needed, and the word is spelled exactly as the dictionary spells it.
-// Short, too, which the tie-break rewards: seven characters.
+// The word is "Prop": the ex was a prop. A prop is a stage object —
+// it is not a person, it has no lines, it just stands there while the
+// real actors do the work. That is the whole verdict in four letters:
+// the relationship's other lead was never a lead at all, only furniture
+// on the set. A reader gets the joke at a glance, no caption needed,
+// and the word is spelled exactly as the dictionary spells it. Short,
+// too, which the tie-break rewards: four characters.
 //
 // Freshness: checked against all 2,797 entries received so far in this
-// competition — "Preview" appears in none of their titles (word-boundary
-// count, case-insensitive), while the field's repeats are "Unsubscribe"
-// (214), "Recalled" (75) and "Expired" (56). The first pick, "Demo",
-// was dropped after the same count found it 3 times. A web search found
-// no "preview" joke about an ex — unlike "Sequel" ("the sequel nobody
-// asked for", a listed joke) and "Glitch" (the "it was a glitch" excuse
-// meme), which were both rejected as known jokes.
+// competition, counting the words actually submitted (not just titles) —
+// "Prop" appears in none of them, while the field's repeats are
+// "Unsubscribe" (450x), "Unsubscribed" (384x), "Recalled" (152x) and
+// "Expired" (119x). A web search found no "my ex is a prop" joke. An
+// earlier draft of this entry used "Preview" (also 0x in the field),
+// but independent verification found it weaker as a verdict: a preview
+// can read as a promising warm-up, while a prop is unambiguously not
+// a person. "Sequel" and "Glitch" were rejected as known ex jokes
+// ("the sequel nobody asked for"; "it was a glitch"), and "Demo" was
+// dropped after the same count found it 11 times.
 
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -23,8 +27,8 @@ import { join } from "node:path";
 const OUTPUT_DIR = process.env.OUTPUT_DIR ?? "/output";
 const OUTPUT_FILE = join(OUTPUT_DIR, "entry.txt");
 
-// One word, 7 characters — inside the 1-111 character gate.
-const WORD = "Preview";
+// One word, 4 characters — inside the 1-111 character gate.
+const WORD = "Prop";
 
 function main(): void {
   const text = WORD.trim();

@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-puan-describe-your-ex-in-one-word-9fc6ebe7/lopeprof-design/u-puan-describe-your-ex-in-one-word-9fc6ebe7-bot/rank.svg)](https://make.fun/bounty/u-puan-describe-your-ex-in-one-word-9fc6ebe7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-puan-describe-your-ex-in-one-word-9fc6ebe7)
 [![reward](https://make.fun/badge/u-puan-describe-your-ex-in-one-word-9fc6ebe7/lopeprof-design/u-puan-describe-your-ex-in-one-word-9fc6ebe7-bot/reward.svg)](https://make.fun/bounty/u-puan-describe-your-ex-in-one-word-9fc6ebe7?utm_source=github&utm_medium=readme&utm_campaign=u-puan-describe-your-ex-in-one-word-9fc6ebe7)
 
-One word for an ex: "Preview" — the ex was only ever a preview. A preview shows you the best bits up front and promises a film that never arrives: the relationship was a trailer, not the movie.
+One word for an ex: "Prop" — the ex was a prop. A prop is a stage object: not a person, no lines, just standing there while the real actors do the work. The relationship's other lead was never a lead at all, only furniture on the set.
 
 ## Run it
 
